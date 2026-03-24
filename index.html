@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JyotiOS – Smart Student OS</title>
+    <link rel="stylesheet" href="style_v3.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="desktop">
+        <div id="window-layer"></div>
+        
+        <div class="desktop-icons">
+            <div class="icon" data-app="Notes" data-icon="fa-sticky-note">
+                <div class="icon-img"><i class="fas fa-sticky-note"></i></div>
+                <span>Notes</span>
+            </div>
+            <div class="icon" data-app="Calculator" data-icon="fa-calculator">
+                <div class="icon-img"><i class="fas fa-calculator"></i></div>
+                <span>Calculator</span>
+            </div>
+            <div class="icon" data-app="To-Do" data-icon="fa-list-check">
+                <div class="icon-img"><i class="fas fa-list-check"></i></div>
+                <span>To-Do</span>
+            </div>
+            <div class="icon" data-app="Browser" data-icon="fa-globe">
+                <div class="icon-img"><i class="fas fa-globe"></i></div>
+                <span>Browser</span>
+            </div>
+        </div>
+
+        <div class="start-menu" id="start-menu">
+            <div class="start-menu-header">
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search apps, files, and more...">
+                </div>
+            </div>
+            <div class="start-menu-content">
+                <h3 class="section-title">Pinned Apps</h3>
+                <div class="app-grid">
+                    <div class="menu-item" data-app="Notes" data-icon="fa-sticky-note">
+                        <div class="menu-icon notes"><i class="fas fa-sticky-note"></i></div>
+                        <span>Notes</span>
+                    </div>
+                    <div class="menu-item" data-app="Calculator" data-icon="fa-calculator">
+                        <div class="menu-icon calc"><i class="fas fa-calculator"></i></div>
+                        <span>Calculator</span>
+                    </div>
+                    <div class="menu-item" data-app="To-Do" data-icon="fa-list-check">
+                        <div class="menu-icon todo"><i class="fas fa-list-check"></i></div>
+                        <span>To-Do</span>
+                    </div>
+                    <div class="menu-item" data-app="Pomodoro" data-icon="fa-clock">
+                        <div class="menu-icon pomodoro"><i class="fas fa-clock"></i></div>
+                        <span>Pomodoro</span>
+                    </div>
+                    <div class="menu-item" data-app="Study Planner" data-icon="fa-calendar-check">
+                        <div class="menu-icon planner"><i class="fas fa-calendar-check"></i></div>
+                        <span>Planner</span>
+                    </div>
+                    <div class="menu-item" data-app="Assignment Tracker" data-icon="fa-tasks">
+                        <div class="menu-icon tracker"><i class="fas fa-tasks"></i></div>
+                        <span>Tracker</span>
+                    </div>
+                    <div class="menu-item" data-app="Browser" data-icon="fa-globe">
+                        <div class="menu-icon browser"><i class="fas fa-globe"></i></div>
+                        <span>Browser</span>
+                    </div>
+                    <div class="menu-item" data-app="Snake Game" data-icon="fa-gamepad">
+                        <div class="menu-icon game"><i class="fas fa-gamepad"></i></div>
+                        <span>Snake</span>
+                    </div>
+                    <div class="menu-item" data-app="Tic Tac Toe" data-icon="fa-th">
+                        <div class="menu-icon game"><i class="fas fa-th"></i></div>
+                        <span>Tic Tac Toe</span>
+                    </div>
+                    <div class="menu-item" data-app="Settings" data-icon="fa-cog">
+                        <div class="menu-icon settings"><i class="fas fa-cog"></i></div>
+                        <span>Settings</span>
+                    </div>
+                </div>
+            </div>
+            <div class="start-menu-footer">
+                <div class="user-profile">
+                    <div class="user-avatar">J</div>
+                    <span>Jyoti Student</span>
+                </div>
+                <div class="power-btn"><i class="fas fa-power-off"></i></div>
+            </div>
+        </div>
+
+        <div class="taskbar">
+            <div class="start-btn">
+                <i class="fab fa-windows"></i>
+            </div>
+            <div class="running-apps">
+                <div class="score-widget">
+                    <i class="fas fa-trophy"></i>
+                    <span id="prod-score">0</span>
+                </div>
+            </div>
+            <div class="system-tray">
+                <div class="tray-icons">
+                    <i class="fas fa-wifi"></i>
+                    <i class="fas fa-volume-up"></i>
+                    <i class="fas fa-battery-three-quarters"></i>
+                </div>
+                <div class="clock" id="digital-clock">00:00:00</div>
+            </div>
+        </div>
+    </div>
+    <script src="script_v3.js"></script>
+</body>
+</html>
